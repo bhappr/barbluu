@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="edisi3.css" />
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -53,9 +54,13 @@
         <rect x="5" y="5" width="2" height="2" fill="#f0cc74"/>
         <rect x="6" y="2" width="1" height="1" fill="#f0cc74"/>
       </svg>
+      <div class="sun-orb" aria-hidden="true"></div>
       <div class="wrap hero-grid">
         <div>
-          <p class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span>Mahasiswa Sistem Informasi</p>
+          <div class="hero-badges">
+            <p class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span>Mahasiswa Sistem Informasi</p>
+            <p class="hero-badge wib-badge"><span class="wib-orb" aria-hidden="true"></span><span id="wibClock">--.--.-- WIB</span></p>
+          </div>
           <h1>
             <span class="h1-hi">Halo, saya</span>
             <span class="grad">Akbar Nantama</span>
@@ -146,7 +151,7 @@
     </section>
 
     <!-- Tentang -->
-    <section id="tentang" class="section">
+    <section id="tentang" class="section sec-about">
       <div class="wrap">
         <div class="section-head reveal">
           <p class="eyebrow">01 / TENTANG</p>
@@ -183,7 +188,7 @@
     </section>
 
     <!-- Skill -->
-    <section id="skill" class="section section-alt">
+    <section id="skill" class="section section-alt sec-skill">
       <div class="wrap">
         <div class="section-head reveal">
           <p class="eyebrow">02 / SKILL</p>
@@ -195,7 +200,7 @@
     </section>
 
     <!-- Proyek -->
-    <section id="proyek" class="section">
+    <section id="proyek" class="section sec-proyek">
       <div class="wrap">
         <div class="section-head reveal">
           <p class="eyebrow">03 / PROYEK</p>
@@ -213,7 +218,7 @@
     </section>
 
     <!-- Sertifikasi -->
-    <section id="sertifikasi" class="section section-alt">
+    <section id="sertifikasi" class="section section-alt sec-sert">
       <div class="wrap">
         <div class="section-head reveal">
           <p class="eyebrow">04 / SERTIFIKASI</p>
@@ -228,7 +233,7 @@
     </section>
 
     <!-- Kontak -->
-    <section id="kontak" class="section">
+    <section id="kontak" class="section sec-kontak">
       <div class="wrap">
         <div class="section-head reveal">
           <p class="eyebrow">05 / KONTAK</p>
@@ -248,5 +253,6 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="edisi3.js"></script>
 </body>
 </html>
