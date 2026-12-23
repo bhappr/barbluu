@@ -1,0 +1,273 @@
+/* ============================================================
+   Portofolio Akbar Nantama — edisi3.css
+   Jam WIB, tema waktu otomatis, dan variasi tiap bagian
+   ============================================================ */
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.wib-badge {
+  gap: 8px;
+  font-family: var(--pixel);
+  font-size: 0.5rem;
+  line-height: 1.8;
+  letter-spacing: 0.5px;
+  color: var(--sun-ink);
+}
+
+.wib-orb {
+  display: block;
+  width: 8px;
+  height: 8px;
+  background: var(--sky);
+  box-shadow: 0 0 0 2px #0b163b;
+}
+
+body[data-wib="pagi"] .wib-orb { background: #ffd9a0; }
+body[data-wib="siang"] .wib-orb { background: var(--gold-soft); }
+body[data-wib="sore"] .wib-orb { background: #ff9d5c; }
+body[data-wib="malam"] .wib-orb { background: var(--sky); }
+
+/* Matahari piksel untuk pagi/siang/sore */
+.sun-orb {
+  position: absolute;
+  top: 130px;
+  right: 18%;
+  z-index: 0;
+  width: 52px;
+  height: 52px;
+  pointer-events: none;
+  background: var(--gold-soft);
+  box-shadow: 0 0 0 8px rgba(255, 213, 107, 0.18), 0 0 46px rgba(255, 213, 107, 0.55);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+body[data-wib="pagi"] .sun-orb {
+  top: 190px;
+  right: 24%;
+  width: 44px;
+  height: 44px;
+  background: #ffd9a0;
+  opacity: 0.9;
+}
+
+body[data-wib="siang"] .sun-orb {
+  opacity: 1;
+}
+
+body[data-wib="sore"] .sun-orb {
+  top: 170px;
+  right: 22%;
+  width: 58px;
+  height: 58px;
+  background: #ff9d5c;
+  box-shadow: 0 0 0 10px rgba(255, 157, 92, 0.2), 0 0 54px rgba(255, 157, 92, 0.6);
+  opacity: 0.95;
+}
+
+/* Langit mengikuti waktu WIB */
+body[data-wib="pagi"] .hero {
+  background: linear-gradient(180deg, #1b3a7a 0%, #27509e 55%, #5b8fd4 100%);
+}
+
+body[data-wib="siang"] .hero {
+  background: linear-gradient(180deg, #143a80 0%, #1f58ab 55%, #4a90da 100%);
+}
+
+body[data-wib="sore"] .hero {
+  background: linear-gradient(180deg, #1c1f5e 0%, #3d2e7c 48%, #8a4a70 100%);
+}
+
+body[data-wib="pagi"] .landing-hero {
+  background: linear-gradient(180deg, #16336e 0%, #244e9c 55%, #5b8fd4 100%);
+}
+
+body[data-wib="siang"] .landing-hero {
+  background: linear-gradient(180deg, #12346f 0%, #1f58ab 55%, #4a90da 100%);
+}
+
+body[data-wib="sore"] .landing-hero {
+  background: linear-gradient(180deg, #1a1c5a 0%, #3a2c78 48%, #8a4a70 100%);
+}
+
+body[data-wib="pagi"] .stars { opacity: 0.45; }
+body[data-wib="siang"] .stars { opacity: 0.22; }
+body[data-wib="sore"] .stars { opacity: 0.7; }
+
+.moon { transition: opacity 0.5s ease; }
+body[data-wib="pagi"] .moon,
+body[data-wib="siang"] .moon { opacity: 0; }
+
+body[data-wib="pagi"] .scene path:nth-of-type(1),
+body[data-wib="siang"] .scene path:nth-of-type(1),
+body[data-wib="sore"] .scene path:nth-of-type(1) { fill: #2b5aac; }
+body[data-wib="pagi"] .scene path:nth-of-type(2),
+body[data-wib="siang"] .scene path:nth-of-type(2),
+body[data-wib="sore"] .scene path:nth-of-type(2) { fill: #163678; }
+
+/* Variasi tiap bagian */
+
+.section {
+  position: relative;
+  overflow: hidden;
+}
+
+.section > .wrap {
+  position: relative;
+  z-index: 1;
+}
+
+/* Tentang: papan dialog RPG */
+.sec-about {
+  background-image: repeating-linear-gradient(135deg, rgba(122, 190, 255, 0.045) 0 2px, transparent 2px 20px);
+}
+
+.sec-about::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: repeating-linear-gradient(90deg, var(--gold) 0 10px, transparent 10px 26px);
+  opacity: 0.55;
+}
+
+.about-text {
+  position: relative;
+  padding: 30px 24px 24px;
+  border: 2px solid var(--line);
+  border-left: 6px solid var(--gold);
+  border-radius: 10px;
+  background: rgba(13, 28, 74, 0.55);
+  box-shadow: 5px 5px 0 #0b163b;
+}
+
+.about-text::before {
+  content: "AKBAR";
+  position: absolute;
+  top: -15px;
+  left: 20px;
+  padding: 4px 10px;
+  font-family: var(--pixel);
+  font-size: 0.5rem;
+  letter-spacing: 0.5px;
+  background: var(--gold);
+  color: var(--ink);
+  border: 2px solid #0b163b;
+}
+
+/* Skill: kartu menu keahlian */
+.sec-skill {
+  background-image:
+    radial-gradient(rgba(122, 190, 255, 0.1) 1.5px, transparent 1.5px),
+    repeating-linear-gradient(45deg, rgba(246, 183, 60, 0.045) 0 3px, transparent 3px 24px);
+  background-size: 22px 22px, auto;
+}
+
+.skill-card {
+  position: relative;
+  padding-top: 30px;
+  overflow: hidden;
+}
+
+.skill-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 6px;
+  background: var(--line);
+}
+
+.skill-card.accent-sky::before { background: var(--sky); }
+.skill-card.accent-grass::before { background: var(--grass); }
+.skill-card.accent-grape::before { background: var(--grape); }
+.skill-card.accent-coral::before { background: var(--coral); }
+.skill-card.accent-sun::before { background: var(--sun); }
+
+.skill-val {
+  font-family: var(--pixel);
+  font-size: 0.5rem;
+  line-height: 1.6;
+  padding: 4px 7px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #172961;
+  color: var(--sun-ink);
+}
+
+/* Proyek: konsol filter dan latar titik */
+.sec-proyek {
+  background-image: radial-gradient(rgba(255, 213, 107, 0.1) 1.5px, transparent 2px);
+  background-size: 28px 28px;
+}
+
+.sec-proyek .toolbar {
+  padding: 14px 16px;
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  background: rgba(13, 28, 74, 0.6);
+  box-shadow: 4px 4px 0 #0b163b;
+}
+
+/* Sertifikasi: bingkai pita emas */
+.sec-sert {
+  background-image:
+    repeating-linear-gradient(90deg, rgba(246, 183, 60, 0.05) 0 2px, transparent 2px 12px),
+    linear-gradient(rgba(122, 190, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(122, 190, 255, 0.05) 1px, transparent 1px);
+  background-size: auto, 32px 32px, 32px 32px;
+}
+
+.sec-sert::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: repeating-linear-gradient(90deg, var(--gold) 0 8px, #0b163b 8px 10px, var(--coral) 10px 18px, #0b163b 18px 20px);
+  opacity: 0.8;
+}
+
+#certifications .card {
+  border-color: rgba(246, 183, 60, 0.6);
+}
+
+#certifications .card-bar {
+  height: 8px;
+  background: var(--gold);
+}
+
+/* Kontak: langit bintang dan warna platform */
+.sec-kontak {
+  background-image:
+    radial-gradient(2px 2px at 30px 40px, rgba(255, 255, 255, 0.35) 50%, transparent 52%),
+    radial-gradient(1.5px 1.5px at 120px 90px, rgba(255, 233, 168, 0.45) 50%, transparent 52%),
+    linear-gradient(180deg, #13265c 0%, #0d1c4a 100%);
+  background-size: 180px 150px, 230px 190px, auto;
+}
+
+.contact-card {
+  border-left-width: 6px;
+}
+
+.contact-card.edge-coral { border-left-color: var(--coral); }
+.contact-card.edge-sky { border-left-color: var(--sky); }
+.contact-card.edge-grass { border-left-color: var(--grass); }
+.contact-card.edge-sun { border-left-color: var(--sun); }
+
+/* Beranda: latar menu */
+.landing-menu {
+  background-image:
+    linear-gradient(rgba(122, 190, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(122, 190, 255, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
