@@ -9,13 +9,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="edisi3.css" />
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body class="landing">
   <!-- Navigasi -->
   <header class="site-head" id="siteHead">
     <nav class="wrap nav" aria-label="Utama">
-      <a href="landing.html" class="brand" aria-label="Akbar Nantama, beranda">
+      <a href="index.html" class="brand" aria-label="Akbar Nantama, beranda">
         <span class="brand-px" aria-hidden="true">
           <span class="coral"></span><span class="sun"></span>
           <span class="sky"></span><span class="grass"></span>
@@ -24,7 +25,7 @@
       </a>
       <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
       <ul class="nav-menu" id="menu">
-        <li><a class="nav-link active" href="landing.html" aria-current="page">Beranda</a></li>
+        <li><a class="nav-link active" href="index.html" aria-current="page">Beranda</a></li>
         <li><a class="nav-link" href="portofolio.html">Portofolio</a></li>
         <li><a class="nav-link" href="portofolio.html#proyek">Proyek</a></li>
         <li><a class="nav-link" href="portofolio.html#sertifikasi">Sertifikasi</a></li>
@@ -51,10 +52,14 @@
         <rect x="5" y="5" width="2" height="2" fill="#f0cc74"/>
         <rect x="6" y="2" width="1" height="1" fill="#f0cc74"/>
       </svg>
+      <div class="sun-orb" aria-hidden="true"></div>
 
       <div class="wrap">
         <div class="landing-inner">
-          <p class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span>Mahasiswa Sistem Informasi</p>
+          <div class="hero-badges">
+            <p class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span>Mahasiswa Sistem Informasi</p>
+            <p class="hero-badge wib-badge"><span class="wib-orb" aria-hidden="true"></span><span id="wibClock">--.--.-- WIB</span></p>
+          </div>
           <h1 class="landing-title">
             <span class="h1-hi">Selamat datang, saya</span>
             <span class="grad">Akbar Nantama</span>
@@ -210,6 +215,37 @@
     } else {
       revealEls.forEach((el) => el.classList.add("is-in"));
     }
+
+    /* Jam WIB dan tema waktu otomatis */
+    (function () {
+      const clock = document.getElementById("wibClock");
+      const timeFmt = new Intl.DateTimeFormat("id-ID", {
+        timeZone: "Asia/Jakarta",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hourCycle: "h23",
+      });
+      const hourFmt = new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Asia/Jakarta",
+        hour: "2-digit",
+        hourCycle: "h23",
+      });
+      function period(hour) {
+        if (hour >= 4 && hour < 11) return "pagi";
+        if (hour >= 11 && hour < 15) return "siang";
+        if (hour >= 15 && hour < 18) return "sore";
+        return "malam";
+      }
+      function tick() {
+        const now = new Date();
+        const hour = Number(hourFmt.format(now));
+        document.body.dataset.wib = period(hour);
+        if (clock) clock.textContent = timeFmt.format(now) + " WIB";
+      }
+      tick();
+      setInterval(tick, 1000);
+    })();
   </script>
 </body>
 </html>
