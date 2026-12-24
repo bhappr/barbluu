@@ -8,6 +8,11 @@ body {
   transition: background-color 0.6s ease;
 }
 
+/* Latar sederhana: tanpa grid di hero dan bagian selang-seling */
+body .pixel-grid { background-image: none; }
+body[data-wib] .section-alt { background-image: none; }
+body[data-wib] .section-alt { background: var(--bg-alt); }
+
 /* ---------- Malam: kalem dan tenang ---------- */
 
 body[data-wib="malam"] {
@@ -50,7 +55,7 @@ body[data-wib="malam"] :is(.avatar-card, .facts, .skill-card, .card, .contact-ca
 }
 
 body[data-wib="malam"] .sec-about {
-  background-image: repeating-linear-gradient(135deg, rgba(140, 170, 230, 0.035) 0 2px, transparent 2px 22px);
+  background-image: linear-gradient(180deg, #0b1736 0%, #0f1f46 100%);
 }
 
 body[data-wib="malam"] .sec-about::before { opacity: 0.35; }
@@ -62,26 +67,15 @@ body[data-wib="malam"] .about-text {
 
 body[data-wib="malam"] .about-text::before { border-color: #071127; }
 
-body[data-wib="malam"] .sec-skill {
-  background-image:
-    radial-gradient(rgba(140, 170, 230, 0.07) 1.5px, transparent 1.5px),
-    repeating-linear-gradient(45deg, rgba(215, 165, 72, 0.03) 0 3px, transparent 3px 26px);
-}
-
-body[data-wib="malam"] .sec-proyek {
-  background-image: radial-gradient(rgba(215, 165, 72, 0.06) 1.5px, transparent 2px);
+body[data-wib="malam"] .sec-skill,
+body[data-wib="malam"] .sec-proyek,
+body[data-wib="malam"] .sec-sert {
+  background-image: none;
 }
 
 body[data-wib="malam"] .sec-proyek .toolbar {
   background: rgba(9, 20, 48, 0.72);
   box-shadow: 4px 4px 0 #071127;
-}
-
-body[data-wib="malam"] .sec-sert {
-  background-image:
-    repeating-linear-gradient(90deg, rgba(215, 165, 72, 0.04) 0 2px, transparent 2px 14px),
-    linear-gradient(rgba(140, 170, 230, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(140, 170, 230, 0.04) 1px, transparent 1px);
 }
 
 body[data-wib="malam"] .sec-sert::before { opacity: 0.55; }
@@ -91,16 +85,11 @@ body[data-wib="malam"] #certifications .card {
 }
 
 body[data-wib="malam"] .sec-kontak {
-  background-image:
-    radial-gradient(1.5px 1.5px at 30px 40px, rgba(230, 240, 255, 0.28) 50%, transparent 52%),
-    radial-gradient(1.5px 1.5px at 120px 90px, rgba(230, 195, 119, 0.22) 50%, transparent 52%),
-    linear-gradient(180deg, #0a1634 0%, #0d1c42 100%);
+  background-image: linear-gradient(180deg, #0a1634 0%, #0d1c42 100%);
 }
 
 body[data-wib="malam"] .landing-menu {
-  background-image:
-    linear-gradient(rgba(140, 170, 230, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(140, 170, 230, 0.035) 1px, transparent 1px);
+  background-image: none;
 }
 
 /* ---------- Sore: senja hangat ---------- */
@@ -140,10 +129,7 @@ body[data-wib="sore"] .sec-proyek .toolbar {
 }
 
 body[data-wib="sore"] .sec-kontak {
-  background-image:
-    radial-gradient(2px 2px at 30px 40px, rgba(255, 220, 170, 0.4) 50%, transparent 52%),
-    radial-gradient(1.5px 1.5px at 120px 90px, rgba(255, 180, 120, 0.45) 50%, transparent 52%),
-    linear-gradient(180deg, #2a1e5c 0%, #3a2566 100%);
+  background-image: linear-gradient(180deg, #2a1e5c 0%, #3a2566 100%);
 }
 
 /* ---------- Pagi & siang: ceria ---------- */
@@ -308,27 +294,19 @@ body:is([data-wib="pagi"], [data-wib="siang"]) .menu-icon {
 
 body:is([data-wib="pagi"], [data-wib="siang"]) .sec-about {
   background-color: #eaf6ff;
-  background-image: repeating-linear-gradient(135deg, rgba(255, 196, 86, 0.16) 0 2px, transparent 2px 20px);
+  background-image: none;
 }
 
 body:is([data-wib="pagi"], [data-wib="siang"]) .sec-about::before { opacity: 0.85; }
 
-body:is([data-wib="pagi"], [data-wib="siang"]) .sec-skill {
-  background-image:
-    radial-gradient(rgba(47, 164, 232, 0.22) 1.5px, transparent 1.5px),
-    repeating-linear-gradient(45deg, rgba(255, 181, 46, 0.16) 0 3px, transparent 3px 24px);
+body:is([data-wib="pagi"], [data-wib="siang"]) .sec-skill,
+body:is([data-wib="pagi"], [data-wib="siang"]) .sec-sert {
+  background-image: none;
 }
 
 body:is([data-wib="pagi"], [data-wib="siang"]) .sec-proyek {
   background-color: #eaf6ff;
-  background-image: radial-gradient(rgba(255, 170, 40, 0.28) 1.5px, transparent 2px);
-}
-
-body:is([data-wib="pagi"], [data-wib="siang"]) .sec-sert {
-  background-image:
-    repeating-linear-gradient(90deg, rgba(255, 181, 46, 0.18) 0 2px, transparent 2px 12px),
-    linear-gradient(rgba(47, 164, 232, 0.14) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(47, 164, 232, 0.14) 1px, transparent 1px);
+  background-image: none;
 }
 
 body:is([data-wib="pagi"], [data-wib="siang"]) .sec-sert::before {
@@ -342,15 +320,10 @@ body:is([data-wib="pagi"], [data-wib="siang"]) #certifications .card {
 
 body:is([data-wib="pagi"], [data-wib="siang"]) .sec-kontak {
   background-color: #eaf6ff;
-  background-image:
-    radial-gradient(2px 2px at 30px 40px, rgba(255, 255, 255, 0.9) 50%, transparent 52%),
-    radial-gradient(2px 2px at 120px 90px, rgba(255, 205, 90, 0.7) 50%, transparent 52%),
-    linear-gradient(180deg, #bfe8ff 0%, #eaf6ff 100%);
+  background-image: linear-gradient(180deg, #c9ebff 0%, #eaf6ff 100%);
 }
 
 body:is([data-wib="pagi"], [data-wib="siang"]) .landing-menu {
   background-color: var(--bg);
-  background-image:
-    linear-gradient(rgba(47, 164, 232, 0.12) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(47, 164, 232, 0.12) 1px, transparent 1px);
+  background-image: none;
 }
