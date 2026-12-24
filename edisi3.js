@@ -133,6 +133,53 @@
     }
   }
 
+    // Sertifikasi: tampilkan sebagai daftar nama, klik untuk buka detail/foto
+    const certGrid = document.getElementById("certifications");
+    if (certGrid && certGrid.querySelectorAll(".card").length) {
+      const items = Array.from(certGrid.querySelectorAll(".card")).map((card) => ({
+        title: (card.querySelector("h3") && card.querySelector("h3").textContent) || "",
+        meta: (card.querySelector(".cert-meta") && card.querySelector(".cert-meta").textContent) || "",
+        status: card.querySelector(".status") ? card.querySelector(".status").outerHTML : "",
+        photo: card.querySelector(".cert-photo") ? card.querySelector(".cert-photo").outerHTML : "",
+        foot: card.querySelector(".card-foot") ? card.querySelector(".card-foot").outerHTML : "",
+      }));
+
+      certGrid.innerHTML =
+        '<ul class="cert-list">' +
+        items
+          .map(
+            (it, i) =>
+              '<li class="cert-item">' +
+              '<button type="button" class="cert-toggle" data-index="' +
+              i +
+              '">' +
+              '<span class="cert-toggle-title">' +
+              it.title +
+              "</span>" +
+              it.status +
+              '<span class="cert-toggle-meta">' +
+              it.meta +
+              "</span>" +
+              "</button>" +
+              '<div class="cert-panel" hidden>' +
+              it.photo +
+              it.foot +
+              "</div>" +
+              "</li>"
+          )
+          .join("") +
+        "</ul>";
+
+      certGrid.querySelectorAll(".cert-toggle").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = btn.closest(".cert-item");
+          const panel = item.querySelector(".cert-panel");
+          const isOpen = item.classList.toggle("is-open");
+          panel.hidden = !isOpen;
+        });
+      });
+    }
+
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", run);
   } else {
