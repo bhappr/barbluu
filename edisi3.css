@@ -128,7 +128,7 @@ body[data-wib="sore"] .scene path:nth-of-type(2) { fill: #163678; }
 
 /* Tentang: papan dialog RPG */
 .sec-about {
-  background-image: repeating-linear-gradient(135deg, rgba(122, 190, 255, 0.045) 0 2px, transparent 2px 20px);
+  background-image: none;
 }
 
 .sec-about::before {
@@ -168,10 +168,7 @@ body[data-wib="sore"] .scene path:nth-of-type(2) { fill: #163678; }
 
 /* Skill: kartu menu keahlian */
 .sec-skill {
-  background-image:
-    radial-gradient(rgba(122, 190, 255, 0.1) 1.5px, transparent 1.5px),
-    repeating-linear-gradient(45deg, rgba(246, 183, 60, 0.045) 0 3px, transparent 3px 24px);
-  background-size: 22px 22px, auto;
+  background-image: none;
 }
 
 .skill-card {
@@ -209,8 +206,7 @@ body[data-wib="sore"] .scene path:nth-of-type(2) { fill: #163678; }
 
 /* Proyek: konsol filter dan latar titik */
 .sec-proyek {
-  background-image: radial-gradient(rgba(255, 213, 107, 0.1) 1.5px, transparent 2px);
-  background-size: 28px 28px;
+  background-image: none;
 }
 
 .sec-proyek .toolbar {
@@ -223,11 +219,7 @@ body[data-wib="sore"] .scene path:nth-of-type(2) { fill: #163678; }
 
 /* Sertifikasi: bingkai pita emas */
 .sec-sert {
-  background-image:
-    repeating-linear-gradient(90deg, rgba(246, 183, 60, 0.05) 0 2px, transparent 2px 12px),
-    linear-gradient(rgba(122, 190, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(122, 190, 255, 0.05) 1px, transparent 1px);
-  background-size: auto, 32px 32px, 32px 32px;
+  background-image: none;
 }
 
 .sec-sert::before {
@@ -252,11 +244,7 @@ body[data-wib="sore"] .scene path:nth-of-type(2) { fill: #163678; }
 
 /* Kontak: langit bintang dan warna platform */
 .sec-kontak {
-  background-image:
-    radial-gradient(2px 2px at 30px 40px, rgba(255, 255, 255, 0.35) 50%, transparent 52%),
-    radial-gradient(1.5px 1.5px at 120px 90px, rgba(255, 233, 168, 0.45) 50%, transparent 52%),
-    linear-gradient(180deg, #13265c 0%, #0d1c4a 100%);
-  background-size: 180px 150px, 230px 190px, auto;
+  background-image: linear-gradient(180deg, #13265c 0%, #0d1c4a 100%);
 }
 
 .contact-card {
@@ -270,8 +258,5 @@ body[data-wib="sore"] .scene path:nth-of-type(2) { fill: #163678; }
 
 /* Beranda: latar menu */
 .landing-menu {
-  background-image:
-    linear-gradient(rgba(122, 190, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(122, 190, 255, 0.05) 1px, transparent 1px);
-  background-size: 32px 32px;
+  background-image: none;
 }
