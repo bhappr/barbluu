@@ -1,0 +1,356 @@
+/* ============================================================
+   Portofolio Akbar Nantama — tema.css
+   Tema waktu WIB untuk seluruh bagian:
+   pagi & siang ceria, sore senja hangat, malam kalem
+   ============================================================ */
+
+body {
+  transition: background-color 0.6s ease;
+}
+
+/* ---------- Malam: kalem dan tenang ---------- */
+
+body[data-wib="malam"] {
+  --bg: #0b1736;
+  --bg-alt: #0f1f46;
+  --panel: #132450;
+  --line: #2a437c;
+  --gold: #d7a548;
+  --gold-soft: #e6c377;
+  --ink: #0a1530;
+  --heading: #edf3ff;
+  --text: #c9d7f0;
+  --muted: #8fa4cb;
+  --sky: #6fb8dc;
+  --grape: #9b8bd6;
+  --coral: #d9737f;
+  --sun: #d7a548;
+  --grass: #79c274;
+  --sky-ink: #8cc7e8;
+  --grape-ink: #b3a3e6;
+  --coral-ink: #e3919b;
+  --sun-ink: #e3c27c;
+  --grass-ink: #96d18f;
+}
+
+body[data-wib="malam"] .hero {
+  background: linear-gradient(180deg, #081330 0%, #0c1c44 52%, #14295c 100%);
+}
+
+body[data-wib="malam"] .landing-hero {
+  background: linear-gradient(180deg, #07112c 0%, #0b1a40 52%, #132858 100%);
+}
+
+body[data-wib="malam"] .glow { opacity: 0.45; }
+body[data-wib="malam"] .stars { opacity: 0.5; }
+body[data-wib="malam"] .moon { filter: drop-shadow(0 0 12px rgba(230, 225, 190, 0.35)); }
+
+body[data-wib="malam"] :is(.avatar-card, .facts, .skill-card, .card, .contact-card, .menu-card, .landing-avatar, .eyebrow, .chip[aria-pressed="true"], .btn-light, .link-btn, .nav-cta, .toolbar) {
+  box-shadow: 5px 5px 0 #071127;
+}
+
+body[data-wib="malam"] .sec-about {
+  background-image: repeating-linear-gradient(135deg, rgba(140, 170, 230, 0.035) 0 2px, transparent 2px 22px);
+}
+
+body[data-wib="malam"] .sec-about::before { opacity: 0.35; }
+
+body[data-wib="malam"] .about-text {
+  background: rgba(9, 20, 48, 0.72);
+  box-shadow: 5px 5px 0 #071127;
+}
+
+body[data-wib="malam"] .about-text::before { border-color: #071127; }
+
+body[data-wib="malam"] .sec-skill {
+  background-image:
+    radial-gradient(rgba(140, 170, 230, 0.07) 1.5px, transparent 1.5px),
+    repeating-linear-gradient(45deg, rgba(215, 165, 72, 0.03) 0 3px, transparent 3px 26px);
+}
+
+body[data-wib="malam"] .sec-proyek {
+  background-image: radial-gradient(rgba(215, 165, 72, 0.06) 1.5px, transparent 2px);
+}
+
+body[data-wib="malam"] .sec-proyek .toolbar {
+  background: rgba(9, 20, 48, 0.72);
+  box-shadow: 4px 4px 0 #071127;
+}
+
+body[data-wib="malam"] .sec-sert {
+  background-image:
+    repeating-linear-gradient(90deg, rgba(215, 165, 72, 0.04) 0 2px, transparent 2px 14px),
+    linear-gradient(rgba(140, 170, 230, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(140, 170, 230, 0.04) 1px, transparent 1px);
+}
+
+body[data-wib="malam"] .sec-sert::before { opacity: 0.55; }
+
+body[data-wib="malam"] #certifications .card {
+  border-color: rgba(215, 165, 72, 0.45);
+}
+
+body[data-wib="malam"] .sec-kontak {
+  background-image:
+    radial-gradient(1.5px 1.5px at 30px 40px, rgba(230, 240, 255, 0.28) 50%, transparent 52%),
+    radial-gradient(1.5px 1.5px at 120px 90px, rgba(230, 195, 119, 0.22) 50%, transparent 52%),
+    linear-gradient(180deg, #0a1634 0%, #0d1c42 100%);
+}
+
+body[data-wib="malam"] .landing-menu {
+  background-image:
+    linear-gradient(rgba(140, 170, 230, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(140, 170, 230, 0.035) 1px, transparent 1px);
+}
+
+/* ---------- Sore: senja hangat ---------- */
+
+body[data-wib="sore"] {
+  --bg: #191d55;
+  --bg-alt: #23205e;
+  --panel: #2a2563;
+  --line: #5d4a9d;
+  --gold: #f4ab5e;
+  --gold-soft: #ffc98a;
+  --heading: #fff6ec;
+  --text: #e6dff7;
+  --muted: #b7b0dd;
+  --sky: #66c2f0;
+  --sky-ink: #8fd4f7;
+  --sun-ink: #ffc98a;
+  --coral-ink: #ff9aa5;
+  --grass-ink: #9fe08f;
+  --grape-ink: #c3b0ff;
+}
+
+body[data-wib="sore"] :is(.avatar-card, .facts, .skill-card, .card, .contact-card, .menu-card, .landing-avatar, .eyebrow, .chip[aria-pressed="true"], .btn-light, .link-btn, .nav-cta) {
+  box-shadow: 5px 5px 0 #120f3a;
+}
+
+body[data-wib="sore"] .about-text {
+  background: rgba(26, 22, 66, 0.75);
+  box-shadow: 5px 5px 0 #120f3a;
+}
+
+body[data-wib="sore"] .about-text::before { border-color: #120f3a; }
+
+body[data-wib="sore"] .sec-proyek .toolbar {
+  background: rgba(26, 22, 66, 0.78);
+  box-shadow: 4px 4px 0 #120f3a;
+}
+
+body[data-wib="sore"] .sec-kontak {
+  background-image:
+    radial-gradient(2px 2px at 30px 40px, rgba(255, 220, 170, 0.4) 50%, transparent 52%),
+    radial-gradient(1.5px 1.5px at 120px 90px, rgba(255, 180, 120, 0.45) 50%, transparent 52%),
+    linear-gradient(180deg, #2a1e5c 0%, #3a2566 100%);
+}
+
+/* ---------- Pagi & siang: ceria ---------- */
+
+body:is([data-wib="pagi"], [data-wib="siang"]) {
+  --bg: #eaf6ff;
+  --bg-alt: #d6ecff;
+  --panel: #ffffff;
+  --line: #8fc1ee;
+  --ink: #1a2b55;
+  --heading: #0f2555;
+  --text: #1e3c72;
+  --muted: #4d6fa3;
+  --sky: #2fa4e8;
+  --grape: #8f6ff0;
+  --coral: #f05a6a;
+  --sun: #ffb52e;
+  --grass: #48b85a;
+  --sky-ink: #0b6fbd;
+  --grape-ink: #6446c9;
+  --coral-ink: #d43a4e;
+  --sun-ink: #a86b00;
+  --grass-ink: #25843a;
+}
+
+body[data-wib="pagi"] {
+  --gold: #ffb52e;
+  --gold-soft: #ffd56b;
+}
+
+body[data-wib="siang"] {
+  --bg: #e3f4ff;
+  --bg-alt: #cdeaff;
+  --gold: #ffae1f;
+  --gold-soft: #ffd45e;
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .site-head,
+body:is([data-wib="pagi"], [data-wib="siang"]) .site-head.scrolled {
+  background: rgba(236, 247, 255, 0.9);
+  border-bottom-color: rgba(143, 193, 238, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+body[data-wib="pagi"] .hero,
+body[data-wib="pagi"] .landing-hero {
+  background: linear-gradient(180deg, #2b7ed2 0%, #52a9eb 52%, #b4e0ff 100%);
+}
+
+body[data-wib="siang"] .hero,
+body[data-wib="siang"] .landing-hero {
+  background: linear-gradient(180deg, #1a6fd0 0%, #3f97e6 52%, #9ad5ff 100%);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) :is(.hero, .landing-hero) {
+  --heading: #ffffff;
+  --text: #f2f8ff;
+  --muted: #e2efff;
+  --panel: rgba(13, 45, 96, 0.3);
+  --line: rgba(255, 255, 255, 0.5);
+  --gold: #ffd56b;
+  --gold-soft: #ffe08a;
+  --ink: #10204a;
+  --sky-ink: #d9f0ff;
+  --sun-ink: #ffe6a0;
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) :is(.hero, .landing-hero) .grad {
+  text-shadow: 4px 4px 0 rgba(13, 45, 100, 0.6);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) :is(.avatar-card, .landing-avatar) {
+  background: #ffffff;
+  border-color: #ffd56b;
+  box-shadow: 5px 5px 0 rgba(16, 52, 105, 0.35);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) :is(.avatar-card, .landing-avatar) .lvl {
+  color: #a86b00;
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .btn-ghost {
+  background: rgba(13, 45, 96, 0.35);
+  border-color: rgba(255, 255, 255, 0.6);
+  color: #ffffff;
+  box-shadow: none;
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .btn-ghost:hover,
+body:is([data-wib="pagi"], [data-wib="siang"]) .btn-ghost:focus-visible {
+  background: rgba(13, 45, 96, 0.55);
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .stars { opacity: 0.12; }
+body:is([data-wib="pagi"], [data-wib="siang"]) .wib-orb { box-shadow: 0 0 0 2px #2b6cb3; }
+body:is([data-wib="pagi"], [data-wib="siang"]) .scene path:nth-of-type(1) { fill: #5aa8e2; }
+body:is([data-wib="pagi"], [data-wib="siang"]) .scene path:nth-of-type(2) { fill: #3b7fc7; }
+
+body:is([data-wib="pagi"], [data-wib="siang"]) :is(.facts, .skill-card, .toolbar, .card, .contact-card, .about-text, .menu-card, .eyebrow, .chip[aria-pressed="true"], .btn-light, .link-btn, .nav-cta) {
+  box-shadow: 4px 5px 0 rgba(38, 90, 150, 0.3);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .card:hover,
+body:is([data-wib="pagi"], [data-wib="siang"]) .card:focus-visible,
+body:is([data-wib="pagi"], [data-wib="siang"]) .contact-card:hover,
+body:is([data-wib="pagi"], [data-wib="siang"]) .contact-card:focus-visible {
+  box-shadow: 6px 6px 0 rgba(38, 90, 150, 0.42);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .about-text {
+  background: #ffffff;
+  border-color: var(--line);
+  border-left-color: var(--gold);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .about-text::before { border-color: var(--line); }
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .sec-proyek .toolbar {
+  background: rgba(255, 255, 255, 0.92);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .skill-val {
+  background: #fff4dc;
+  border-color: var(--line);
+  color: var(--sun-ink);
+  box-shadow: none;
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .bar { background: #d3e7fb; }
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .bar-fill {
+  background-image: repeating-linear-gradient(90deg, transparent 0 8px, #d3e7fb 8px 10px);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .cert-photo {
+  background: #eaf4ff;
+  border-bottom-color: var(--line);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .cert-photo-empty {
+  color: var(--muted);
+  background-image:
+    linear-gradient(rgba(47, 164, 232, 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(47, 164, 232, 0.16) 1px, transparent 1px);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .tags li {
+  background: #eef7ff;
+  border-color: var(--line);
+  color: var(--text);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) :is(.card-num, .no-link) { color: #5d7fb3; }
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .menu-icon {
+  background: #eaf4ff;
+  border-color: var(--line);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .sec-about {
+  background-color: #eaf6ff;
+  background-image: repeating-linear-gradient(135deg, rgba(255, 196, 86, 0.16) 0 2px, transparent 2px 20px);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .sec-about::before { opacity: 0.85; }
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .sec-skill {
+  background-image:
+    radial-gradient(rgba(47, 164, 232, 0.22) 1.5px, transparent 1.5px),
+    repeating-linear-gradient(45deg, rgba(255, 181, 46, 0.16) 0 3px, transparent 3px 24px);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .sec-proyek {
+  background-color: #eaf6ff;
+  background-image: radial-gradient(rgba(255, 170, 40, 0.28) 1.5px, transparent 2px);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .sec-sert {
+  background-image:
+    repeating-linear-gradient(90deg, rgba(255, 181, 46, 0.18) 0 2px, transparent 2px 12px),
+    linear-gradient(rgba(47, 164, 232, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(47, 164, 232, 0.14) 1px, transparent 1px);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .sec-sert::before {
+  background: repeating-linear-gradient(90deg, var(--gold) 0 8px, #ffffff 8px 10px, var(--coral) 10px 18px, #ffffff 18px 20px);
+  opacity: 0.9;
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) #certifications .card {
+  border-color: rgba(255, 175, 45, 0.75);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .sec-kontak {
+  background-color: #eaf6ff;
+  background-image:
+    radial-gradient(2px 2px at 30px 40px, rgba(255, 255, 255, 0.9) 50%, transparent 52%),
+    radial-gradient(2px 2px at 120px 90px, rgba(255, 205, 90, 0.7) 50%, transparent 52%),
+    linear-gradient(180deg, #bfe8ff 0%, #eaf6ff 100%);
+}
+
+body:is([data-wib="pagi"], [data-wib="siang"]) .landing-menu {
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(rgba(47, 164, 232, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(47, 164, 232, 0.12) 1px, transparent 1px);
+}
