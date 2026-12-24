@@ -20,6 +20,9 @@
     accents.forEach((c) => {
       if (name.classList.contains(c)) card.classList.add("edge-" + c);
     });
+    if (name.textContent.trim().toLowerCase() === "github") {
+      card.setAttribute("href", "https://github.com/bhappr");
+    }
   });
 })();
 
