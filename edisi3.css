@@ -6,6 +6,7 @@
 @import url("tema.css");
 @import url("latar.css");
 @import url("salju.css");
+@import url("alam.css");
 
 .hero-badges {
   display: flex;
