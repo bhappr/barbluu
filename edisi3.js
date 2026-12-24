@@ -132,7 +132,6 @@
       }
     }
 
-    console.log("RUN certGrid:", document.getElementById("certifications"), "cards:", document.getElementById("certifications") && document.getElementById("certifications").querySelectorAll(".card").length);
     // Sertifikasi: tampilkan sebagai daftar nama, klik untuk buka detail/foto
     const certGrid = document.getElementById("certifications");
     if (certGrid && certGrid.querySelectorAll(".card").length) {
