@@ -261,3 +261,48 @@ body[data-wib="sore"] .scene path:nth-of-type(2) { fill: #163678; }
 .landing-menu {
   background-image: none;
 }
+
+/* Timeline pengalaman */
+.timeline {
+  position: relative;
+  padding-left: 24px;
+  border-left: 2px solid var(--line);
+  display: grid;
+  gap: 18px;
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -31px;
+  top: 8px;
+  width: 10px;
+  height: 10px;
+  background: var(--gold);
+  border: 2px solid #0b163b;
+}
+
+.timeline-content {
+  padding: 14px 16px;
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  background: rgba(13, 28, 74, 0.55);
+  box-shadow: 4px 4px 0 #0b163b;
+}
+
+.timeline-content h3 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+.timeline-meta {
+  font-family: var(--pixel);
+  font-size: 0.5rem;
+  line-height: 1.8;
+  letter-spacing: 0.5px;
+  color: var(--sun-ink);
+  margin: 0 0 8px;
+}
