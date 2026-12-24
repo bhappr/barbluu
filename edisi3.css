@@ -3,6 +3,8 @@
    Jam WIB, tema waktu otomatis, dan variasi tiap bagian
    ============================================================ */
 
+@import url("tema.css");
+
 .hero-badges {
   display: flex;
   flex-wrap: wrap;
