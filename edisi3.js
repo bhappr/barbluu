@@ -131,7 +131,6 @@
         else menu.appendChild(li);
       }
     }
-  }
 
     // Sertifikasi: tampilkan sebagai daftar nama, klik untuk buka detail/foto
     const certGrid = document.getElementById("certifications");
@@ -179,6 +178,7 @@
         });
       });
     }
+  }
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", run);
