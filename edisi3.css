@@ -4,6 +4,8 @@
    ============================================================ */
 
 @import url("tema.css");
+@import url("latar.css");
+@import url("salju.css");
 
 .hero-badges {
   display: flex;
