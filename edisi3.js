@@ -58,3 +58,84 @@
   tick();
   setInterval(tick, 1000);
 })();
+
+/* ============================================================
+   Penyesuaian dari contoh porto: teks, badge, pengalaman, telepon
+   ============================================================ */
+(function () {
+  function run() {
+    // Ganti teks "Tekan start untuk memulai" menjadi "Tekan PORTO untuk masuk"
+    document.querySelectorAll(".press-start").forEach((el) => {
+      el.textContent = "Tekan PORTO untuk masuk";
+    });
+
+    // Badge "Tersedia untuk kolaborasi" di hero
+    document.querySelectorAll(".hero-badges").forEach((badges) => {
+      if (!badges.textContent.includes("Tersedia untuk kolaborasi")) {
+        const p = document.createElement("p");
+        p.className = "hero-badge";
+        p.textContent = "Tersedia untuk kolaborasi";
+        badges.appendChild(p);
+      }
+    });
+
+    // Telepon di daftar kontak (portofolio)
+    const contactList = document.getElementById("contactLinks");
+    if (contactList && !contactList.querySelector('a[href^="tel:"]')) {
+      const li = document.createElement("li");
+      li.className = "reveal is-in";
+      li.innerHTML =
+        '<a class="contact-card" href="tel:+62123456789">' +
+        '<span class="contact-name sun">Telepon</span>' +
+        '<span class="contact-open">Buka &rarr;</span>' +
+        "</a>";
+      if (contactList.children.length > 1) {
+        contactList.insertBefore(li, contactList.children[1]);
+      } else {
+        contactList.appendChild(li);
+      }
+    }
+
+    // Bagian Pengalaman & pendidikan (portofolio), disisipkan sebelum Kontak
+    const kontak = document.getElementById("kontak");
+    if (kontak && !document.getElementById("pengalaman")) {
+      const section = document.createElement("section");
+      section.id = "pengalaman";
+      section.className = "section section-alt sec-skill";
+      section.innerHTML =
+        '<div class="wrap">' +
+        '  <div class="section-head reveal is-in">' +
+        '    <p class="eyebrow">05 / PENGALAMAN</p>' +
+        "    <h2>Pengalaman & pendidikan</h2>" +
+        '    <p class="section-sub">Riwayat pengalaman kerja dan pendidikan. Isi data di file <code>script.js</code>.</p>' +
+        "  </div>" +
+        '  <div class="timeline" id="experienceList">' +
+        '    <p class="empty-note">Belum ada pengalaman. Tambahkan data di EXPERIENCES pada script.js.</p>' +
+        "  </div>" +
+        "</div>";
+      kontak.parentNode.insertBefore(section, kontak);
+
+      const kontakEyebrow = kontak.querySelector(".eyebrow");
+      if (kontakEyebrow) kontakEyebrow.textContent = "06 / KONTAK";
+
+      // Tambah link navigasi Pengalaman sebelum Kontak
+      const menu = document.getElementById("menu");
+      if (menu && !menu.querySelector('a[href="#pengalaman"]')) {
+        const li = document.createElement("li");
+        li.innerHTML = '<a class="nav-link" href="#pengalaman">Pengalaman</a>';
+        const items = Array.from(menu.querySelectorAll("li"));
+        const kontakItem = items.find((item) =>
+          item.textContent.trim().toLowerCase().includes("kontak")
+        );
+        if (kontakItem) menu.insertBefore(li, kontakItem);
+        else menu.appendChild(li);
+      }
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", run);
+  } else {
+    run();
+  }
+})();
