@@ -28,9 +28,15 @@ const SKILL_GROUPS = [
     name: "Pengembangan",
     color: "grape",
     skills: [
-      { name: "Web (HTML, CSS, JS)", level: 60 },
+      { name: "Web (HTML, JS)", level: 60 },
+      { name: "Python", level: 50 },
       { name: "Pemrograman dasar", level: 50 },
     ],
+  },
+  {
+    name: "AI",
+    color: "sun",
+    skills: [{ name: "Dasar AI", level: 40 }],
   },
 ];
 
