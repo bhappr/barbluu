@@ -306,3 +306,58 @@ body[data-wib="sore"] .scene path:nth-of-type(2) { fill: #163678; }
   color: var(--sun-ink);
   margin: 0 0 8px;
 }
+
+/* Sertifikasi: daftar nama, klik untuk buka detail */
+.cert-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.cert-item {
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  background: rgba(13, 28, 74, 0.55);
+  box-shadow: 4px 4px 0 #0b163b;
+  overflow: hidden;
+}
+
+.cert-toggle {
+  width: 100%;
+  text-align: left;
+  padding: 12px 14px;
+  background: transparent;
+  border: none;
+  color: var(--ink);
+  font: inherit;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.cert-toggle-title {
+  font-weight: 700;
+}
+
+.cert-toggle-meta {
+  width: 100%;
+  font-size: 0.85rem;
+  color: var(--sun-ink);
+}
+
+.cert-panel {
+  padding: 12px 14px;
+  border-top: 2px solid var(--line);
+}
+
+.cert-panel[hidden] {
+  display: none;
+}
+
+.cert-item.is-open .cert-toggle {
+  background: rgba(246, 183, 60, 0.08);
+}
