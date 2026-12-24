@@ -261,3 +261,33 @@ body[data-wib="sore"] .scene path:nth-of-type(2) { fill: #163678; }
 .landing-menu {
   background-image: none;
 }
+
+/* Hujan tipis (aktif saat body.is-rain) */
+.rain-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  --rain-color: rgba(60, 90, 160, 0.32);
+}
+
+body.is-rain .rain-overlay { opacity: 1; }
+
+body[data-wib="malam"].is-rain .rain-overlay { --rain-color: rgba(180, 210, 255, 0.3); }
+
+.rain-overlay::before {
+  content: "";
+  position: absolute;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: 200%;
+  background-image: repeating-linear-gradient(175deg, var(--rain-color) 0 1px, transparent 1px 18px);
+  animation: rain-fall 0.75s linear infinite;
+}
+
+@keyframes rain-fall {
+  to { transform: translateY(50%); }
+}

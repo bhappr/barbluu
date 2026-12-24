@@ -58,7 +58,6 @@
         <div class="landing-inner">
           <div class="hero-badges">
             <p class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span>Mahasiswa Sistem Informasi</p>
-            <p class="hero-badge wib-badge"><span class="wib-orb" aria-hidden="true"></span><span id="wibClock">--.--.-- WIB</span></p>
           </div>
           <h1 class="landing-title">
             <span class="h1-hi">Selamat datang, saya</span>
@@ -217,36 +216,7 @@
       revealEls.forEach((el) => el.classList.add("is-in"));
     }
 
-    /* Jam WIB dan tema waktu otomatis */
-    (function () {
-      const clock = document.getElementById("wibClock");
-      const timeFmt = new Intl.DateTimeFormat("id-ID", {
-        timeZone: "Asia/Jakarta",
-        hour: "2-digit",
-        minute: "2-digit",
-        second: "2-digit",
-        hourCycle: "h23",
-      });
-      const hourFmt = new Intl.DateTimeFormat("en-GB", {
-        timeZone: "Asia/Jakarta",
-        hour: "2-digit",
-        hourCycle: "h23",
-      });
-      function period(hour) {
-        if (hour >= 4 && hour < 11) return "pagi";
-        if (hour >= 11 && hour < 15) return "siang";
-        if (hour >= 15 && hour < 18) return "sore";
-        return "malam";
-      }
-      function tick() {
-        const now = new Date();
-        const hour = Number(hourFmt.format(now));
-        document.body.dataset.wib = period(hour);
-        if (clock) clock.textContent = timeFmt.format(now) + " WIB";
-      }
-      tick();
-      setInterval(tick, 1000);
-    })();
   </script>
+  <script src="edisi3.js"></script>
 </body>
 </html>
