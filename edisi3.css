@@ -563,3 +563,108 @@ body[data-wib="malam"] .cert-item {
 .about-dialog-body .facts {
   margin-top: 18px;
 }
+
+/* Hero: nama kecil, judul besar, baris minat, chip berikon, tombol berikon */
+.hero-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px;
+  font-family: var(--pixel);
+  font-size: 0.55rem;
+  line-height: 1.8;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+}
+
+.hero-name::before {
+  content: "";
+  width: 28px;
+  height: 2px;
+  background: currentColor;
+}
+
+@media (min-width: 768px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1.75fr) minmax(0, 0.85fr);
+  }
+}
+
+.hero h1.hero-title,
+.landing-hero .landing-title {
+  margin-top: 0;
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: clamp(1.95rem, 4.6vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--heading);
+  text-shadow: none;
+}
+
+.hero h1.hero-title .grad,
+.landing-hero .landing-title .grad,
+body[data-wib] :is(.hero, .landing-hero) .grad {
+  display: inline;
+  margin: 0;
+  font-family: inherit;
+  font-size: 1em;
+  line-height: inherit;
+  letter-spacing: inherit;
+  color: var(--gold-soft);
+  text-shadow: none;
+}
+
+.hero-tagline {
+  margin-top: 18px;
+  max-width: 40rem;
+  padding-left: 14px;
+  border-left: 3px solid var(--sky);
+  font-size: clamp(0.95rem, 2.2vw, 1.15rem);
+  font-weight: 600;
+  color: var(--sky-ink);
+}
+
+.hero-badges {
+  margin-top: 28px;
+  gap: 10px 12px;
+}
+
+.hero-badge {
+  gap: 10px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--heading);
+}
+
+.hero-badge .btn-ico {
+  width: 17px;
+  height: 17px;
+  color: var(--sun-ink);
+}
+
+.hero-actions {
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.hero-actions .btn {
+  gap: 10px;
+  padding: 0 24px;
+}
+
+.btn-ico {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

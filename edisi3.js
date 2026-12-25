@@ -74,7 +74,10 @@
       if (!badges.textContent.includes("Tersedia untuk kolaborasi")) {
         const p = document.createElement("p");
         p.className = "hero-badge";
-        p.textContent = "Tersedia untuk kolaborasi";
+        p.innerHTML =
+          '<svg class="btn-ico" viewBox="0 0 24 24" aria-hidden="true">' +
+          '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>' +
+          "Tersedia untuk kolaborasi";
         badges.appendChild(p);
       }
     });
