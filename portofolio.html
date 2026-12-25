@@ -158,30 +158,10 @@
           <h2>Tentang saya</h2>
           <p class="section-sub">Sedikit perkenalan tentang latar belakang dan apa yang sedang saya pelajari.</p>
         </div>
-        <div class="about-grid">
-          <div class="about-text reveal">
-            <p>Saya Akbar Nantama, mahasiswa Sistem Informasi di Universitas Binaniaga Indonesia yang tertarik pada cara teknologi membantu proses bisnis menjadi lebih rapi dan cepat.</p>
-            <p>Saat ini saya belajar merancang basis data, menganalisis kebutuhan sistem, dan membangun aplikasi sederhana. Setiap proyek di portofolio ini adalah langkah belajar saya.</p>
-          </div>
-          <div class="about-facts reveal" style="transition-delay: 100ms">
-            <dl class="facts">
-              <div>
-                <dt>Kampus</dt>
-                <dd>Universitas Binaniaga Indonesia</dd>
-              </div>
-              <div>
-                <dt>Jurusan</dt>
-                <dd>Sistem Informasi</dd>
-              </div>
-              <div>
-                <dt>Minat</dt>
-                <dd>Web, data, analisis sistem, AI</dd>
-              </div>
-              <div>
-                <dt>Status</dt>
-                <dd>Sedang belajar dan membuat proyek</dd>
-              </div>
-            </dl>
+        <div class="about-grid about-single">
+          <div class="about-text about-preview reveal">
+            <p class="about-short">Halo, saya Akbar Nantama, mahasiswa Sistem Informasi di Universitas Binaniaga Indonesia yang tertarik pada cara teknologi membantu proses bisnis menjadi lebih rapi dan cepat.</p>
+            <button type="button" class="about-more" id="aboutMoreBtn" aria-haspopup="dialog" aria-controls="aboutDialog">Baca selengkapnya <span aria-hidden="true">&rarr;</span></button>
           </div>
         </div>
       </div>
@@ -244,6 +224,80 @@
       </div>
     </section>
   </main>
+
+  <!-- Detail Tentang (panel) -->
+  <dialog id="aboutDialog" class="about-dialog" aria-labelledby="aboutDialogTitle">
+    <div class="about-dialog-inner">
+      <div class="about-dialog-top">
+        <div>
+          <p class="eyebrow">01 / TENTANG</p>
+          <h2 id="aboutDialogTitle">Tentang saya</h2>
+        </div>
+        <button type="button" class="about-close" id="aboutCloseBtn" aria-label="Tutup panel tentang">&times;</button>
+      </div>
+      <div class="about-dialog-body">
+        <div class="about-profile">
+          <div class="about-avatar" aria-hidden="true">
+            <svg viewBox="0 0 12 13" shape-rendering="crispEdges">
+              <rect x="3" y="0" width="6" height="1" fill="#3b2a20"/>
+              <rect x="2" y="1" width="8" height="1" fill="#3b2a20"/>
+              <rect x="2" y="2" width="1" height="1" fill="#3b2a20"/>
+              <rect x="3" y="2" width="6" height="1" fill="#f2b98f"/>
+              <rect x="9" y="2" width="1" height="1" fill="#3b2a20"/>
+              <rect x="2" y="3" width="1" height="1" fill="#f2b98f"/>
+              <rect x="3" y="3" width="1" height="1" fill="#0d0a1f"/>
+              <rect x="4" y="3" width="4" height="1" fill="#f2b98f"/>
+              <rect x="8" y="3" width="1" height="1" fill="#0d0a1f"/>
+              <rect x="9" y="3" width="1" height="1" fill="#f2b98f"/>
+              <rect x="10" y="3" width="1" height="1" fill="#0d0a1f"/>
+              <rect x="2" y="4" width="8" height="1" fill="#f2b98f"/>
+              <rect x="3" y="5" width="1" height="1" fill="#f2b98f"/>
+              <rect x="4" y="5" width="4" height="1" fill="#c0392b"/>
+              <rect x="8" y="5" width="1" height="1" fill="#f2b98f"/>
+              <rect x="4" y="6" width="4" height="1" fill="#f2b98f"/>
+              <rect x="2" y="7" width="8" height="1" fill="#5bb6d8"/>
+              <rect x="1" y="8" width="1" height="1" fill="#f2b98f"/>
+              <rect x="2" y="8" width="8" height="2" fill="#5bb6d8"/>
+              <rect x="10" y="8" width="1" height="1" fill="#f2b98f"/>
+              <rect x="1" y="9" width="1" height="1" fill="#f2b98f"/>
+              <rect x="10" y="9" width="1" height="1" fill="#f2b98f"/>
+              <rect x="2" y="10" width="8" height="1" fill="#9b84ee"/>
+              <rect x="2" y="11" width="2" height="1" fill="#9b84ee"/>
+              <rect x="8" y="11" width="2" height="1" fill="#9b84ee"/>
+              <rect x="2" y="12" width="2" height="1" fill="#f58a9c"/>
+              <rect x="8" y="12" width="2" height="1" fill="#f58a9c"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Akbar Nantama</h3>
+            <p class="about-role">Mahasiswa Sistem Informasi · Web · Data · AI</p>
+          </div>
+        </div>
+        <p class="about-label">RINGKASAN</p>
+        <p>Saya Akbar Nantama, mahasiswa Sistem Informasi di Universitas Binaniaga Indonesia yang tertarik pada cara teknologi membantu proses bisnis menjadi lebih rapi dan cepat.</p>
+        <p>Saat ini saya belajar merancang basis data, menganalisis kebutuhan sistem, dan membangun aplikasi sederhana. Setiap proyek di portofolio ini adalah langkah belajar saya.</p>
+        <p>Saya fokus pada pengembangan web, pengolahan data, analisis sistem, dan dasar-dasar AI, termasuk penggunaan Python untuk latihan dan proyek.</p>
+        <dl class="facts">
+          <div>
+            <dt>Kampus</dt>
+            <dd>Universitas Binaniaga Indonesia</dd>
+          </div>
+          <div>
+            <dt>Jurusan</dt>
+            <dd>Sistem Informasi</dd>
+          </div>
+          <div>
+            <dt>Minat</dt>
+            <dd>Web, data, analisis sistem, AI</dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd>Sedang belajar dan membuat proyek</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </dialog>
 
   <footer class="site-foot">
     <div class="wrap">

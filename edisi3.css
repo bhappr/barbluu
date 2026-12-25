@@ -361,3 +361,163 @@ body[data-wib="sore"] .scene path:nth-of-type(2) { fill: #163678; }
 .cert-item.is-open .cert-toggle {
   background: rgba(246, 183, 60, 0.08);
 }
+
+/* Tentang: pengantar singkat dan panel detail */
+.about-single {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 760px;
+}
+
+.about-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.about-short {
+  margin: 0;
+}
+
+.about-more {
+  align-self: flex-start;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--sky);
+  font-family: var(--pixel);
+  font-size: 0.6rem;
+  line-height: 1.8;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+
+.about-more:hover,
+.about-more:focus-visible {
+  color: var(--grass);
+}
+
+.about-more:focus-visible {
+  outline: 2px solid var(--sky);
+  outline-offset: 4px;
+}
+
+.about-dialog {
+  width: min(560px, calc(100% - 28px));
+  max-height: min(86vh, 760px);
+  padding: 0;
+  border: 2px solid var(--gold);
+  border-radius: 12px;
+  background: #0e1f4d;
+  color: #edf3ff;
+  box-shadow: 6px 6px 0 #071127, 0 24px 60px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+}
+
+.about-dialog::backdrop {
+  background: rgba(4, 9, 24, 0.78);
+  backdrop-filter: blur(3px);
+}
+
+.about-dialog-inner {
+  display: flex;
+  flex-direction: column;
+  max-height: inherit;
+}
+
+.about-dialog-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 22px 14px;
+  border-bottom: 2px solid var(--line);
+}
+
+.about-dialog-top .eyebrow {
+  margin: 0;
+}
+
+.about-dialog-top h2 {
+  margin: 6px 0 0;
+  font-size: 1.5rem;
+  color: #edf3ff;
+}
+
+.about-close {
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--sky);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.about-close:hover,
+.about-close:focus-visible {
+  border-color: var(--gold);
+  color: var(--ink);
+}
+
+.about-dialog-body {
+  padding: 18px 22px 24px;
+  overflow-y: auto;
+}
+
+.about-profile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.about-avatar {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 86px;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  background: #172961;
+}
+
+.about-avatar svg {
+  width: 58px;
+  height: auto;
+}
+
+.about-profile h3 {
+  margin: 0 0 4px;
+  font-size: 1.15rem;
+  color: #edf3ff;
+}
+
+.about-role {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--sun-ink);
+}
+
+.about-label {
+  margin: 16px 0 8px;
+  font-family: var(--pixel);
+  font-size: 0.5rem;
+  letter-spacing: 0.5px;
+  color: var(--sky);
+}
+
+.about-dialog-body > p:not(.about-label) {
+  margin: 0 0 12px;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #dbe6fb;
+}
+
+.about-dialog-body .facts {
+  margin-top: 18px;
+}

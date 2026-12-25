@@ -186,3 +186,19 @@
     run();
   }
 })();
+
+/* ============================================================
+   Tentang: tombol baca selengkapnya membuka panel detail
+   ============================================================ */
+(function () {
+  const dialog = document.getElementById("aboutDialog");
+  const openBtn = document.getElementById("aboutMoreBtn");
+  const closeBtn = document.getElementById("aboutCloseBtn");
+  if (!dialog || !openBtn) return;
+
+  openBtn.addEventListener("click", () => dialog.showModal());
+  if (closeBtn) closeBtn.addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+})();
