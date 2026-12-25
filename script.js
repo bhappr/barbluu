@@ -86,6 +86,14 @@ const PROJECTS = [
    ------------------------------------------------------------ */
 const CERTIFICATIONS = [
   {
+    title: "DevFest Bogor 2026",
+    issuer: "GDG Bogor",
+    date: "28 November 2026",
+    link: "",
+    status: "Selesai",
+    image: "assets/sertifikat-devfest-bogor-2026.jpg",
+  },
+  {
     title: "Sertifikasi ProjectAAL",
     issuer: "ProjectAAL",
     date: "",
